@@ -12,7 +12,9 @@
 ---
 
 Développeur full-stack, spécialisé **Ruby on Rails**, avec **5 ans d'expérience**.
+Au quotidien, je construis des applications métier. À côté, je conçois des **sites vitrines** rapides, accessibles et bien référencés pour des indépendants et des associations.
 
+- 🎨 **Sites vitrines** : design sur mesure, Astro et Tailwind CSS, accessibilité et SEO, mise en ligne avec nom de domaine.
 - 🔌 **Intégrations d'API et webhooks** : je connecte les outils entre eux, proprement.
 - ⚙️ **Automatisation de processus métier** avec Sidekiq.
 - ✅ **Qualité du code** : RSpec, intégration continue, refactoring.
@@ -27,6 +29,8 @@ Développeur full-stack, spécialisé **Ruby on Rails**, avec **5 ans d'expérie
 ![RSpec](https://img.shields.io/badge/RSpec-6DA34D?style=flat-square&logo=rubygems&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 ## Projets
 
