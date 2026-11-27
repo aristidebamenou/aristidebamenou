@@ -30,17 +30,23 @@ Développeur full-stack, spécialisé **Ruby on Rails**, avec **5 ans d'expérie
 
 ## Projets
 
-### [Watt's Up Électricité](https://alexandrajardin.fr)
-Carte de visite en ligne pour une électricienne. Accessibilité, SEO et données structurées schema.org.<br>
-[Site](https://alexandrajardin.fr) · [Code](https://github.com/aristidebamenou/watts-up-carte)
-
-### [Maison Mawuena](https://aristidebamenou.github.io/mawuena/)
-Site vitrine d'un salon de massage et bien-être. Astro 5, Tailwind CSS v4, déployé par GitHub Actions.<br>
-[Site](https://aristidebamenou.github.io/mawuena/) · [Code](https://github.com/aristidebamenou/mawuena)
-
-### [Paroisse de Romainville](https://aristidebamenou.github.io/saint-germain-romainville/)
-Site vitrine de la paroisse Saint-Germain-l'Auxerrois. Statique, léger, sans aucune dépendance.<br>
-[Site](https://aristidebamenou.github.io/saint-germain-romainville/) · [Code](https://github.com/aristidebamenou/saint-germain-romainville)
+<table>
+  <tr>
+    <td width="30%"><b><a href="https://alexandrajardin.fr">Watt's Up Électricité</a></b></td>
+    <td>Carte de visite en ligne pour une électricienne. Accessibilité, SEO et données structurées schema.org.</td>
+    <td width="15%" align="center"><a href="https://alexandrajardin.fr">Site</a> · <a href="https://github.com/aristidebamenou/watts-up-carte">Code</a></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://aristidebamenou.github.io/mawuena/">Maison Mawuena</a></b></td>
+    <td>Site vitrine d'un salon de massage et bien-être. Astro 5, Tailwind CSS v4, déployé par GitHub Actions.</td>
+    <td align="center"><a href="https://aristidebamenou.github.io/mawuena/">Site</a> · <a href="https://github.com/aristidebamenou/mawuena">Code</a></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://aristidebamenou.github.io/saint-germain-romainville/">Paroisse de Romainville</a></b></td>
+    <td>Site vitrine de la paroisse Saint-Germain-l'Auxerrois. Statique, léger, sans aucune dépendance.</td>
+    <td align="center"><a href="https://aristidebamenou.github.io/saint-germain-romainville/">Site</a> · <a href="https://github.com/aristidebamenou/saint-germain-romainville">Code</a></td>
+  </tr>
+</table>
 
 ## En ce moment
 
