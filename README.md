@@ -4,6 +4,7 @@
 
 **Développeur full-stack · Ruby on Rails · IA**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-aristidebamenou.github.io-E8742C?style=flat-square&logo=githubpages&logoColor=white)](https://aristidebamenou.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aristide--bamenou-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aristide-bamenou)
 [![E-mail](https://img.shields.io/badge/E--mail-me%20contacter-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:aristide.bamenou@proton.me)
 
@@ -13,6 +14,8 @@
 
 Développeur full-stack, spécialisé **Ruby on Rails**, avec **5 ans d'expérience**.
 Au quotidien, je construis des applications métier. À côté, je conçois des **sites vitrines** rapides, accessibles et bien référencés pour des indépendants et des associations.
+
+👉 **Mon portfolio : [aristidebamenou.github.io/portfolio](https://aristidebamenou.github.io/portfolio/)** (parcours, projets, CV en français et en anglais).
 
 - 🎨 **Sites vitrines** : design sur mesure, Astro et Tailwind CSS, accessibilité et SEO, mise en ligne avec nom de domaine.
 - 🔌 **Intégrations d'API et webhooks** : je connecte les outils entre eux, proprement.
@@ -65,5 +68,5 @@ Côté développement, j'explore les skills et commandes sur mesure pour Claude 
 ---
 
 <div align="center">
-<sub>Ouvert aux échanges : écris-moi sur <a href="https://www.linkedin.com/in/aristide-bamenou">LinkedIn</a> ou par <a href="mailto:aristide.bamenou@proton.me">e-mail</a>.</sub>
+<sub>Ouvert aux échanges : découvre mon <a href="https://aristidebamenou.github.io/portfolio/">portfolio</a>, puis écris-moi sur <a href="https://www.linkedin.com/in/aristide-bamenou">LinkedIn</a> ou par <a href="mailto:aristide.bamenou@proton.me">e-mail</a>.</sub>
 </div>
